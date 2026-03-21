@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export default function App() {
 
-  const RENDER_URL = "https://website-avskexim-admin-backend.onrender.com/";
+  const RENDER_URL = "https://website-avskexim-admin-backend.onrender.com";
   const [formData, setFormData] = useState({
     productName: '',
     hsCode: '',
