@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export default function App() {
 
-
+  const RENDER_URL = "https://website-avskexim-admin-backend.onrender.com/";
   const [formData, setFormData] = useState({
     productName: '',
     hsCode: '',
@@ -25,7 +25,7 @@ export default function App() {
 
     try {
       // Call your backend API to search for the product
-      const response = await fetch(`/api/products?name=${formData.productName}`);
+      const response = await fetch(`${RENDER_URL}/api/products?name=${formData.productName}`);
       const product = await response.json();
 
       if (product && product.id) {
@@ -51,8 +51,8 @@ export default function App() {
     e.preventDefault();
 
     const url = existingProductId 
-        ? `/api/products/${existingProductId}` // UPDATE URL
-        : '/api/products';                     // INSERT URL
+        ? `${RENDER_URL}/api/products/${existingProductId}` // UPDATE URL
+        : `${RENDER_URL}/api/products`;                     // INSERT URL
         
     const method = existingProductId ? 'PUT' : 'POST';
 
