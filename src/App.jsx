@@ -99,8 +99,8 @@ export default function App() {
             </label>
             <div className="mt-2.5">
               <input
-                id="first-name"
-                name="first-name"
+                id="productName"
+                name="productName"
                 type="text"
                 value={formData.productName} 
                 onChange={handleChange} 
@@ -116,8 +116,8 @@ export default function App() {
             </label>
             <div className="mt-2.5">
               <input
-                id="last-name"
-                name="last-name"
+                id="hsCode"
+                name="hsCode"
                 type="text"
                 value={formData.hsCode} 
                 onChange={handleChange}
@@ -132,8 +132,8 @@ export default function App() {
             </label>
             <div className="mt-2.5">
               <input
-                id="company"
-                name="company"
+                id="description"
+                name="description"
                 type="text"
                 value={formData.description} 
                 onChange={handleChange}
